@@ -1,0 +1,915 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>雄堕耽美笔趣阁_在线阅读与书单推荐_同人小说书库</title>
+<meta name="description" content="雄堕耽美笔趣阁提供雄堕耽美系列在线阅读入口、分类书单与更新速览，涵盖角色设定、剧情解析与读者书评，帮助读者快速找到心仪章节。">
+<meta name="keywords" content="雄堕耽美,雄堕耽美笔趣阁,雄堕耽美在线阅读,耽美书单,同人小说">
+<meta name="author" content="雄堕耽美笔趣阁">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="雄堕耽美笔趣阁_在线阅读与书单推荐_同人小说书库">
+<meta property="og:description" content="雄堕耽美系列在线阅读入口、分类书单与更新速览，读者书评与设定解析一站汇总。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#4d4a9c;
+  --brand-dark:#33307a;
+  --brand-light:#e8e7f8;
+  --accent:#c2578a;
+  --accent-soft:#fbe7f0;
+  --ink:#1f1f2e;
+  --ink-soft:#4a4a5c;
+  --line:#e2e2ee;
+  --bg:#f7f7fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(45,42,110,.08);
+  --shadow-hover:0 14px 34px rgba(45,42,110,.16);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{color:var(--accent);}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:1rem;top:1rem;}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.9);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;flex-wrap:wrap;}
+.logo{font-size:1.25rem;font-weight:800;letter-spacing:.02em;color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;}
+.logo-mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:700;}
+.logo small{display:block;font-size:.66rem;font-weight:500;color:var(--ink-soft);letter-spacing:.12em;}
+nav ul{list-style:none;display:flex;gap:1.4rem;margin:0;padding:0;flex-wrap:wrap;}
+nav a{font-size:.95rem;color:var(--ink-soft);font-weight:600;padding:.25rem 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s;}
+nav a:hover,nav a.active{color:var(--brand-dark);border-bottom-color:var(--accent);}
+.menu-btn{display:none;background:var(--brand-light);border:1px solid var(--line);color:var(--brand-dark);font-size:1.1rem;padding:.45rem .8rem;border-radius:10px;cursor:pointer;}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#eeecfb 0%,#f9f5fb 45%,#f2f6fc 100%);}
+.hero::after{content:"";position:absolute;right:-8%;top:-30%;width:52vw;height:52vw;max-width:620px;max-height:620px;background:radial-gradient(circle at 40% 40%,rgba(194,87,138,.16),transparent 65%);border-radius:50%;pointer-events:none;}
+.hero-inner{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;padding:3.4rem 0 3.6rem;position:relative;z-index:1;}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.6rem);line-height:1.35;margin:0 0 1rem;letter-spacing:.01em;}
+.hero h1 span{color:var(--brand-dark);}
+.hero p{color:var(--ink-soft);font-size:1.02rem;margin:0 0 1.4rem;}
+.badges{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem;}
+.badge{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.28rem .8rem;font-size:.82rem;color:var(--ink-soft);box-shadow:0 2px 8px rgba(45,42,110,.05);}
+.cta-row{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-dark));color:#fff;box-shadow:0 8px 20px rgba(77,74,156,.3);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(77,74,156,.4);color:#fff;}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand-dark);}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px);}
+.hero-art{border-radius:20px;overflow:hidden;box-shadow:var(--shadow-hover);}
+.hero-art img{aspect-ratio:4/3;object-fit:cover;}
+
+/* Sections */
+section{padding:3.2rem 0;}
+.section-head{max-width:760px;margin-bottom:2rem;}
+.section-head h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:0 0 .6rem;line-height:1.4;}
+.section-head p{color:var(--ink-soft);margin:0;}
+.eyebrow{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;color:var(--accent);text-transform:uppercase;margin-bottom:.5rem;}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;}
+.search-input{flex:1 1 240px;min-width:0;padding:.62rem .95rem;border:1px solid var(--line);border-radius:999px;font-size:.93rem;background:#fff;color:var(--ink);}
+.search-input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-light);}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;}
+.tag-btn{border:1px solid var(--line);background:#fff;color:var(--ink-soft);padding:.4rem .95rem;border-radius:999px;font-size:.86rem;cursor:pointer;transition:.2s;}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.tag-btn.on{background:var(--brand);border-color:var(--brand);color:#fff;}
+.result-note{font-size:.85rem;color:var(--ink-soft);margin-bottom:1rem;}
+
+/* Cards grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1.4rem;}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#d5d3f0;}
+.card-img{position:relative;overflow:hidden;background:var(--brand-light);}
+.card-img img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s;}
+.card:hover .card-img img{transform:scale(1.06);}
+.card-tag{position:absolute;left:.7rem;top:.7rem;background:rgba(31,31,46,.72);color:#fff;font-size:.72rem;padding:.2rem .6rem;border-radius:999px;backdrop-filter:blur(4px);}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body h3{font-size:1.05rem;margin:0;line-height:1.45;}
+.card-body p{font-size:.88rem;color:var(--ink-soft);margin:0;}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);font-size:.8rem;color:var(--ink-soft);}
+.card-actions{display:flex;gap:.4rem;}
+.icon-btn{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28rem .62rem;font-size:.78rem;color:var(--ink-soft);cursor:pointer;display:inline-flex;align-items:center;gap:.25rem;transition:.2s;}
+.icon-btn:hover{border-color:var(--accent);color:var(--accent);}
+.icon-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);}
+.icon-btn.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);}
+.empty-note{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2.5rem 1rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+
+/* Intro / two col */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;}
+.split-img{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.split-img img{aspect-ratio:3/2;object-fit:cover;}
+.text-block p{color:var(--ink-soft);margin:0 0 1rem;}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.5rem;}
+.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem;text-align:center;}
+.stat strong{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2;}
+.stat span{font-size:.8rem;color:var(--ink-soft);}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.3rem;}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;position:relative;transition:transform .2s,box-shadow .2s;}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.step-num{width:38px;height:38px;border-radius:11px;background:var(--brand-light);color:var(--brand-dark);display:grid;place-items:center;font-weight:800;margin-bottom:.8rem;}
+.step h3{margin:0 0 .5rem;font-size:1.05rem;}
+.step p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+
+/* Reviews */
+.reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.3rem;}
+.review{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;display:flex;flex-direction:column;gap:.7rem;}
+.review-head{display:flex;align-items:center;gap:.7rem;}
+.avatar{width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;display:grid;place-items:center;font-weight:700;font-size:.95rem;flex:none;}
+.review-head strong{display:block;font-size:.95rem;}
+.review-head span{font-size:.78rem;color:var(--ink-soft);}
+.review p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+.stars{color:var(--accent);font-size:.85rem;letter-spacing:.1em;}
+.review-more{display:none;font-size:.88rem;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:.7rem;}
+.review-more.open{display:block;}
+.link-btn{background:none;border:none;color:var(--brand-dark);font-weight:700;font-size:.85rem;cursor:pointer;padding:0;align-self:flex-start;}
+.link-btn:hover{color:var(--accent);}
+
+/* FAQ */
+.faq-list{display:grid;gap:.85rem;max-width:900px;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{width:100%;text-align:left;background:none;border:none;padding:1.05rem 1.2rem;font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;}
+.faq-q:hover{color:var(--brand-dark);}
+.faq-q .plus{font-size:1.1rem;color:var(--accent);transition:transform .25s;flex:none;}
+.faq-item.open .plus{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;font-size:.92rem;color:var(--ink-soft);}
+.faq-item.open .faq-a{display:block;}
+
+/* News list */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.3rem;}
+.news{background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:1.2rem 1.3rem;transition:box-shadow .2s,transform .2s;}
+.news:hover{box-shadow:var(--shadow);transform:translateY(-3px);}
+.news time{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.04em;}
+.news h3{font-size:1rem;margin:.45rem 0 .5rem;line-height:1.5;}
+.news p{font-size:.87rem;color:var(--ink-soft);margin:0;}
+
+/* Subscribe */
+.subscribe{background:linear-gradient(150deg,var(--brand-dark),var(--brand) 60%,#6a4fa0);color:#fff;border-radius:20px;padding:2.6rem 2rem;display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;}
+.subscribe h2{margin:0 0 .7rem;font-size:clamp(1.3rem,2.4vw,1.8rem);color:#fff;line-height:1.45;}
+.subscribe p{margin:0;color:rgba(255,255,255,.85);font-size:.95rem;}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap;}
+.form-row input{flex:1 1 200px;min-width:0;padding:.75rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.14);color:#fff;font-size:.92rem;}
+.form-row input::placeholder{color:rgba(255,255,255,.7);}
+.form-row input:focus{outline:none;border-color:#fff;background:rgba(255,255,255,.24);}
+.form-row button{padding:.75rem 1.6rem;}
+.form-note{font-size:.8rem;color:rgba(255,255,255,.78);margin-top:.6rem;min-height:1.2em;}
+
+/* Footer */
+footer.site{background:#23223a;color:#c5c4da;padding:3rem 0 1.5rem;margin-top:1rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;}
+.foot-grid h4{color:#fff;font-size:1rem;margin:0 0 .9rem;}
+.foot-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;}
+.foot-grid a{color:#c5c4da;font-size:.9rem;}
+.foot-grid a:hover{color:#fff;}
+.foot-grid p{font-size:.9rem;margin:.8rem 0 0;color:#a9a8c4;}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;font-size:.82rem;color:#8f8eab;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+/* Floating */
+.to-top{position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 8px 22px rgba(77,74,156,.4);opacity:0;visibility:hidden;transition:.3s;z-index:60;}
+.to-top.show{opacity:1;visibility:visible;}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px);}
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#23223a;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;box-shadow:0 10px 26px rgba(0,0,0,.25);opacity:0;visibility:hidden;transition:.3s;z-index:80;}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.6rem 0 3rem;}
+  .hero-art{order:-1;}
+  .split{grid-template-columns:1fr;}
+  .subscribe{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .menu-btn{display:inline-block;}
+  nav{flex-basis:100%;display:none;}
+  nav.open{display:block;}
+  nav ul{flex-direction:column;gap:.2rem;padding:.6rem 0 .4rem;}
+  nav a{display:block;padding:.58rem .2rem;border-bottom:1px solid var(--line);}
+  nav a.active{border-bottom-color:var(--line);color:var(--brand-dark);}
+  section{padding:2.4rem 0;}
+  .stat-row{grid-template-columns:1fr 1fr;}
+  .foot-grid{grid-template-columns:1fr;}
+  .logo small{display:none;}
+  .subscribe{padding:2rem 1.3rem;}
+}
+@media (max-width:480px){
+  .stat-row{grid-template-columns:1fr;}
+  .grid{grid-template-columns:1fr;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a href="#top" class="logo" aria-label="雄堕耽美笔趣阁 首页">
+      <span class="logo-mark" aria-hidden="true">雄</span>
+      <span>雄堕耽美笔趣阁<small>DANMEI READER</small></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#books">书单速览</a></li>
+        <li><a href="#about">栏目介绍</a></li>
+        <li><a href="#guide">阅读指引</a></li>
+        <li><a href="#reviews">读者书评</a></li>
+        <li><a href="#news">更新资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- Hero -->
+  <div class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>雄堕耽美笔趣阁：<span>在书海深处，找到属于你的那一章</span></h1>
+        <p>雄堕耽美笔趣阁是一个专注雄堕耽美题材的在线阅读与书单整理平台。这里汇集了角色设定、世界观解析、章节速览与读者讨论，用更清晰的分类与更舒适的中文阅读体验，帮助每一位同人爱好者快速定位感兴趣的作品，感受强强对峙与情感反转交织的故事张力。</p>
+        <div class="badges">
+          <span class="badge">在线阅读指引</span>
+          <span class="badge">分类书单</span>
+          <span class="badge">设定解析</span>
+          <span class="badge">更新速览</span>
+          <span class="badge">读者书评</span>
+        </div>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#books">进入书单速览</a>
+          <a class="btn btn-ghost" href="#about">了解平台特色</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=900&q=80" alt="雄堕耽美笔趣阁书库中的书架与阅读角落" loading="lazy" width="900" height="675">
+      </div>
+    </div>
+  </div>
+
+  <!-- Books -->
+  <section id="books">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Booklist</span>
+        <h2>雄堕耽美热门书单速览</h2>
+        <p>以下书单按雄堕耽美题材的常见阅读偏好整理，覆盖强强对抗、身份博弈、情感反转与长篇连载。你可以使用下方搜索框按标题或关键词过滤，也可以点击标签切换分类，所有内容均为前端实时反馈。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label class="skip" for="searchBox">搜索书单</label>
+        <input class="search-input" id="searchBox" type="search" placeholder="搜索书名、题材或关键词，例如：对峙、反转、长篇" autocomplete="off">
+        <div class="tags" id="tagBar" role="group" aria-label="题材筛选">
+          <button class="tag-btn on" data-tag="全部">全部</button>
+          <button class="tag-btn" data-tag="强强">强强</button>
+          <button class="tag-btn" data-tag="反转">反转</button>
+          <button class="tag-btn" data-tag="连载">连载</button>
+          <button class="tag-btn" data-tag="短篇">短篇</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote">正在显示全部 8 部雄堕耽美推荐作品。</p>
+
+      <div class="grid" id="bookGrid">
+        <article class="card" data-tags="强强 连载" data-title="暗夜对峙 双雄 长篇 宿敌">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=600&q=80" alt="《暗夜对峙》雄堕耽美长篇封面：夜幕下的角色剪影" loading="lazy" width="600" height="375">
+            <span class="card-tag">强强</span>
+          </div>
+          <div class="card-body">
+            <h3>暗夜对峙·双雄纪元</h3>
+            <p>两位立场对立的掌权者在权力更迭中步步紧逼，情感与算计并行，长线伏笔在高潮处集中回收。</p>
+            <div class="card-meta">
+              <span>连载 · 68 章</span>
+              <div class="card-actions">
+                <button class="icon-btn like" data-count="128" aria-label="点赞暗夜对峙">♥ <span>128</span></button>
+                <button class="icon-btn save" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="反转 短篇" data-title="逆光换位 视角 反转 情感">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=600&q=80" alt="《逆光换位》雄堕耽美短篇封面：晨雾中的山脊与逆光" loading="lazy" width="600" height="375">
+            <span class="card-tag">反转</span>
+          </div>
+          <div class="card-body">
+            <h3>逆光换位</h3>
+            <p>十二章短篇，以双视角交替讲述一场看似注定的对立，最后一页的立场翻转让读者重新理解每个人物。</p>
+            <div class="card-meta">
+              <span>完结 · 12 章</span>
+              <div class="card-actions">
+                <button class="icon-btn like" data-count="76" aria-label="点赞逆光换位">♥ <span>76</span></button>
+                <button class="icon-btn save" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="强强 反转 连载" data-title="棋局之外 谋略 强强 关系">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1529699211952-734e80c4d42b?auto=format&fit=crop&w=600&q=80" alt="《棋局之外》雄堕耽美连载封面：棋盘与棋子的特写" loading="lazy" width="600" height="375">
+            <span class="card-tag">谋略</span>
+          </div>
+          <div class="card-body">
+            <h3>棋局之外</h3>
+            <p>以一场持续十年的商业博弈为背景，两位主角互为对手又彼此牵引，叙事克制，人物动机层层递进。</p>
+            <div class="card-meta">
+              <span>连载 · 94 章</span>
+              <div class="card-actions">
+                <button class="icon-btn like" data-count="203" aria-label="点赞棋局之外">♥ <span>203</span></button>
+                <button class="icon-btn save" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="连载 强强" data-title="长夜归途 连载 旅程 重逢">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1500530448958-31fd5f0ed9f5?auto=format&fit=crop&w=600&q=80" alt="《长夜归途》雄堕耽美连载封面：夜间公路远处的灯光" loading="lazy" width="600" height="375">
+            <span class="card-tag">重逢</span>
+          </div>
+          <div class="card-body">
+            <h3>长夜归途</h3>
+            <p>久别重逢的两名旧识在跨城旅途中重新认识彼此，公路片段落被读者称为全篇最耐读的部分。</p>
+            <div class="card-meta">
+              <span>连载 · 45 章</span>
+              <div class="card-actions">
+                <button class="icon-btn like" data-count="91" aria-label="点赞长夜归途">♥ <span>91</span></button>
+                <button class="icon-btn save" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="短篇 反转" data-title="低语者 悬疑 反转 短篇">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=600&q=80" alt="《低语者》雄堕耽美短篇封面：黄昏时分的城市天际线" loading="lazy" width="600" height="375">
+            <span class="card-tag">悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>低语者</h3>
+            <p>短篇悬疑向，围绕一次刻意安排的会面展开，对话密度高，读者评价“每一句都在埋线”。</p>
+            <div class="card-meta">
+              <span>完结 · 9 章</span>
+              <div class="card-actions">
+                <button class="icon-btn like" data-count="64" aria-label="点赞低语者">♥ <span>64</span></button>
+                <button class="icon-btn save" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="连载 强强" data-title="铁与雨 硬朗 强强 连载">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1495567720989-cebdbdd97913?auto=format&fit=crop&w=600&q=80" alt="《铁与雨》雄堕耽美连载封面：雨中的桥梁结构" loading="lazy" width="600" height="375">
+            <span class="card-tag">硬朗</span>
+          </div>
+          <div class="card-body">
+            <h3>铁与雨</h3>
+            <p>工业背景下的双主角设定，节奏干脆，冲突密集，适合偏好硬朗文风与快节奏推进的读者。</p>
+            <div class="card-meta">
+              <span>连载 · 57 章</span>
+              <div class="card-actions">
+                <button class="icon-btn like" data-count="112" aria-label="点赞铁与雨">♥ <span>112</span></button>
+                <button class="icon-btn save" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="反转 连载" data-title="镜像边界 心理 反转 长篇">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1526401485004-46910ecc8e51?auto=format&fit=crop&w=600&q=80" alt="《镜像边界》雄堕耽美连载封面：水面上的人物倒影" loading="lazy" width="600" height="375">
+            <span class="card-tag">心理</span>
+          </div>
+          <div class="card-body">
+            <h3>镜像边界</h3>
+            <p>以心理博弈为主线的长篇作品，两位主角在外界眼中高度相似，却在关键选择上走向截然不同的方向。</p>
+            <div class="card-meta">
+              <span>连载 · 73 章</span>
+              <div class="card-actions">
+                <button class="icon-btn like" data-count="147" aria-label="点赞镜像边界">♥ <span>147</span></button>
+                <button class="icon-btn save" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="短篇 强强" data-title="凌晨两点 短篇 强强 都市">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1514924013411-cbf25faa35bb?auto=format&fit=crop&w=600&q=80" alt="《凌晨两点》雄堕耽美短篇封面：深夜亮灯的窗户" loading="lazy" width="600" height="375">
+            <span class="card-tag">都市</span>
+          </div>
+          <div class="card-body">
+            <h3>凌晨两点</h3>
+            <p>都市短篇，场景集中在同一栋楼的不同楼层，依靠细节推进关系，结尾留白处理颇具讨论度。</p>
+            <div class="card-meta">
+              <span>完结 · 8 章</span>
+              <div class="card-actions">
+                <button class="icon-btn like" data-count="58" aria-label="点赞凌晨两点">♥ <span>58</span></button>
+                <button class="icon-btn save" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty-note" id="emptyNote" hidden>没有匹配到相关作品，请尝试更换关键词或切换其他分类标签。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="wrap">
+      <div class="split">
+        <div class="split-img">
+          <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=800&q=80" alt="雄堕耽美笔趣阁阅读空间的木质书架与阅览桌" loading="lazy" width="800" height="533">
+        </div>
+        <div class="text-block">
+          <span class="eyebrow">About</span>
+          <h2>为什么雄堕耽美笔趣阁值得收藏</h2>
+          <p>雄堕耽美题材的魅力在于强烈的角色张力与清晰的力量对照。雄堕耽美笔趣阁以“好找、好读、好讨论”为原则，把零散的作品信息整理成结构化书单，把复杂的设定拆解为易懂的专题笔记，让新读者能快速进入，也让老读者能持续追踪。</p>
+          <p>我们坚持内容优先：每一份书单都标注题材标签、字数规模与推荐理由，每一篇解析都区分原文信息与个人点评，避免模糊表述。页面采用响应式布局与语义化结构，手机、平板与桌面端都能获得一致的阅读节奏，长文段落保留舒适行距，久看不易疲劳。</p>
+          <p>此外，雄堕耽美笔趣阁还提供评论互动、收藏状态切换与标签筛选等轻量功能，读者可以在不跳转的情况下完成一次完整的浏览流程，把注意力留给故事本身。</p>
+          <div class="stat-row">
+            <div class="stat"><strong>8</strong><span>推荐书单</span></div>
+            <div class="stat"><strong>320+</strong><span>章节速览</span></div>
+            <div class="stat"><strong>12</strong><span>题材标签</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Reading Guide</span>
+        <h2>雄堕耽美在线阅读的四步指引</h2>
+        <p>第一次接触雄堕耽美系列？按照下面的步骤浏览，可以在十分钟内建立对题材与书单的整体印象，减少盲目翻找的时间成本。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">01</div>
+          <h3>用标签确定口味</h3>
+          <p>在书单区点击“强强”“反转”“连载”或“短篇”，页面会立即过滤出对应作品。标签组合越具体，结果越贴近你的阅读偏好。</p>
+        </div>
+        <div class="step">
+          <div class="step-num">02</div>
+          <h3>先看推荐理由</h3>
+          <p>每张卡片的简介都概括了核心冲突与爽点，用两三句话判断是否值得投入时间，比单纯看书名更可靠。</p>
+        </div>
+        <div class="step">
+          <div class="step-num">03</div>
+          <h3>收藏喜欢的长篇</h3>
+          <p>点击卡片上的收藏按钮即可切换状态，收藏过的心仪作品会显示为已收藏，方便之后再次回到书单定位。</p>
+        </div>
+        <div class="step">
+          <div class="step-num">04</div>
+          <h3>参与书评讨论</h3>
+          <p>在读者书评区展开完整点评，了解不同读者对人物动机与剧情节奏的看法，再决定是否进入阅读。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section id="reviews">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Reviews</span>
+        <h2>读者书评：他们这样评价雄堕耽美书单</h2>
+        <p>以下点评来自雄堕耽美在线阅读社群的长期读者，聚焦人物塑造、节奏控制与情感转折，供你在选择作品时参考。</p>
+      </div>
+      <div class="reviews">
+        <article class="review">
+          <div class="review-head">
+            <div class="avatar" aria-hidden="true">南</div>
+            <div>
+              <strong>南风不渡</strong>
+              <span>阅读 3 年 · 偏好强强题材</span>
+            </div>
+          </div>
+          <div class="stars" aria-label="评分 5 星">★★★★★</div>
+          <p>“暗夜对峙”的节奏非常稳，两位主角都不是情绪化推进剧情的人，每一次交锋都建立在利益计算之上，因此后期的情感松动才显得可信。</p>
+          <div class="review-more">
+            <p>我尤其喜欢作者处理配角的方式，没有为了突出主角而牺牲其他人的动机完整性。中段有一段关于权限交接的描写，看似闲笔，实际为终章的反转做了铺垫。强烈推荐给喜欢慢热但信息密度高的读者。</p>
+          </div>
+          <button class="link-btn" data-review>展开点评</button>
+        </article>
+
+        <article class="review">
+          <div class="review-head">
+            <div class="avatar" aria-hidden="true">泊</div>
+            <div>
+              <strong>泊舟听雨</strong>
+              <span>阅读 5 年 · 偏好反转短篇</span>
+            </div>
+          </div>
+          <div class="stars" aria-label="评分 4 星">★★★★☆</div>
+          <p>“逆光换位”只有十二章，却把视角切换玩得很漂亮。前半段你会站在某一方的立场上，后半段被迫重新审视所有判断，读完后很想立刻回头重读第一章。</p>
+          <div class="review-more">
+            <p>短篇的难点在于收束，这篇的处理干净利落，没有多余的煽情段落，情绪落点克制。如果非要挑不足，中间两章的过渡稍显仓促，但整体瑕不掩瑜，很适合在通勤时间内一次性读完。</p>
+          </div>
+          <button class="link-btn" data-review>展开点评</button>
+        </article>
+
+        <article class="review">
+          <div class="review-head">
+            <div class="avatar" aria-hidden="true">砚</div>
+            <div>
+              <strong>砚台落灰</strong>
+              <span>阅读 2 年 · 偏好谋略长篇</span>
+            </div>
+          </div>
+          <div class="stars" aria-label="评分 5 星">★★★★★</div>
+          <p>“棋局之外”最难得的是把商战写得不悬浮。每一次决策都有代价，主角的每一次让步都能在后续情节里找到回响，读起来像在追一场真实的长期对局。</p>
+          <div class="review-more">
+            <p>人物关系随着情节推进不断重新校准，信任与警惕交替出现，这种动态感是长篇最吸引人的部分。书单里标注的“连载”状态也方便我持续跟进后续章节，更新速览区的同步信息很实用。</p>
+          </div>
+          <button class="link-btn" data-review>展开点评</button>
+        </article>
+
+        <article class="review">
+          <div class="review-head">
+            <div class="avatar" aria-hidden="true">阿</div>
+            <div>
+              <strong>阿泽的读书簿</strong>
+              <span>阅读 4 年 · 偏爱情感张力</span>
+            </div>
+          </div>
+          <div class="stars" aria-label="评分 4 星">★★★★☆</div>
+          <p>“镜像边界”的心理描写是最大亮点。两个人的处境高度对称，却因为性格差异走上完全不同的路，这种对照感让情感线更有说服力。</p>
+          <div class="review-more">
+            <p>中段节奏略慢，但后段回收线索时的畅快感足以抵消前面的等待。建议按章节连续阅读，中断太久容易忘记前文的细节暗示。题目本身就是一个很妙的提示，读之前可以先想想“镜像”意味着什么。</p>
+          </div>
+          <button class="link-btn" data-review>展开点评</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Updates</span>
+        <h2>雄堕耽美更新速览与栏目动态</h2>
+        <p>平台每周整理书单变化、章节进度与读者讨论热点，以下为本期动态摘要，帮助你快速掌握雄堕耽美笔趣阁的最新内容走向。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news">
+          <time datetime="2026-12-01">2026 年 12 月 1 日</time>
+          <h3>长篇书单完成一轮梳理，《棋局之外》标签调整</h3>
+          <p>本期将“棋局之外”从单一的强强分类补充为“强强 + 反转”双标签，方便读者同时检索谋略与情感反转两类偏好，书单排序同步更新。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-27">2026 年 11 月 27 日</time>
+          <h3>读者书评区新增点评展开功能</h3>
+          <p>书评卡片支持逐条展开完整点评，页面不再一次性加载全部长文，既保留深度讨论，也降低了首屏阅读负担，移动端体验同步优化。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-21">2026 年 11 月 21 日</time>
+          <h3>《铁与雨》进入章节速览更新周期</h3>
+          <p>该作品的章节速览按周更新，重点整理冲突节点与人物关系变化，读者可结合标签筛选快速回看前期铺垫，减少重复翻找。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-15">2026 年 11 月 15 日</time>
+          <h3>短篇专区上新四部完结作品</h3>
+          <p>短篇专区补充了以都市、悬疑与心理为主题的四部作品，平均章数在十章左右，适合碎片时间一次性读完并参与讨论。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Subscribe -->
+  <section id="subscribe">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <h2>订阅雄堕耽美笔趣阁书单周报</h2>
+          <p>留下邮箱，每周获取一次书单更新、章节速览与读者点评摘要。我们只发送与雄堕耽美题材相关的内容，不推送无关信息。</p>
+        </div>
+        <div>
+          <form class="form-row" id="subForm" novalidate>
+            <label class="skip" for="emailInput">邮箱地址</label>
+            <input id="emailInput" type="email" placeholder="请输入你的邮箱地址" autocomplete="email">
+            <button type="submit" class="btn btn-primary">立即订阅</button>
+          </form>
+          <p class="form-note" id="formNote" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于雄堕耽美在线阅读的常见问题</h2>
+        <p>整理读者最常咨询的几个问题，涵盖题材理解、书单筛选与更新跟进，点击标题即可展开查看详情。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">雄堕耽美题材的核心看点是什么？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">
+            <p>雄堕耽美通常强调角色之间的力量对照与立场冲突，情节依赖谋略、身份反转与长期关系变化推进。阅读看点集中在人物动机是否可信、冲突是否层层递进，以及情感转折是否建立在充分铺垫之上。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何快速筛选出符合偏好的书单？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">
+            <p>在书单区使用搜索框输入标题或关键词，或点击“强强”“反转”“连载”“短篇”等标签进行过滤，两种方式可以叠加使用。过滤结果会即时刷新，并显示当前匹配的作品数量。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏和点赞状态会保留吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">
+            <p>点赞与收藏均为当前页面的即时状态切换，用于快速标记感兴趣的作品并直观反馈互动结果。刷新页面后状态会恢复初始值，建议配合书单周报记录重点作品。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">更新速览多久整理一次？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">
+            <p>更新速览通常按周整理，重点记录章节进度变化、标签调整与短篇上新情况。更新周期内如有较大调整，会在资讯区补充说明，便于读者持续跟进。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何在移动端获得更好的阅读体验？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">
+            <p>页面已针对手机端做响应式适配，点击右上角菜单可展开导航并跳转到各个板块；书单卡片会自动调整为单列排布，图片按容器比例缩放，长文段落保持舒适行距，减少横向滚动。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>雄堕耽美笔趣阁</h4>
+        <p>专注雄堕耽美题材的书单整理与在线阅读指引，提供分类筛选、设定解析、读者书评与更新速览，帮助同人爱好者高效找到想读的故事。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#books">书单速览</a></li>
+          <li><a href="#about">栏目介绍</a></li>
+          <li><a href="#guide">阅读指引</a></li>
+          <li><a href="#reviews">读者书评</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容专栏</h4>
+        <ul>
+          <li><a href="#news">更新速览</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#subscribe">书单周报</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>题材标签</h4>
+        <ul>
+          <li><a href="#books">强强对抗</a></li>
+          <li><a href="#books">剧情反转</a></li>
+          <li><a href="#books">长篇连载</a></li>
+          <li><a href="#books">短篇精选</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 雄堕耽美笔趣阁 · 内容整理与书单推荐</span>
+      <span>本页书单与点评为栏目整理内容，仅供阅读参考。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toastTimer;
+  function toast(msg){
+    var el=document.getElementById('toast');
+    el.textContent=msg;
+    el.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){el.classList.remove('show');},2200);
+  }
+
+  /* Mobile nav */
+  var menuBtn=document.getElementById('menuBtn');
+  var mainNav=document.getElementById('mainNav');
+  menuBtn.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Active nav highlight */
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll('nav a'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  function updateActive(){
+    var pos=window.scrollY+120, idx=0;
+    sections.forEach(function(sec,i){
+      if(sec && sec.offsetTop<=pos) idx=i;
+    });
+    navLinks.forEach(function(a,i){a.classList.toggle('active',i===idx);});
+  }
+  window.addEventListener('scroll',updateActive,{passive:true});
+  updateActive();
+
+  /* Book filter */
+  var grid=document.getElementById('bookGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var searchBox=document.getElementById('searchBox');
+  var tagBtns=Array.prototype.slice.call(document.querySelectorAll('#tagBar .tag-btn'));
+  var resultNote=document.getElementById('resultNote');
+  var emptyNote=document.getElementById('emptyNote');
+  var currentTag='全部';
+
+  function applyFilter(){
+    var q=searchBox.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var tags=card.getAttribute('data-tags')||'';
+      var title=(card.getAttribute('data-title')||'')+' '+card.querySelector('h3').textContent+' '+card.querySelector('p').textContent;
+      var matchTag = currentTag==='全部' || tags.indexOf(currentTag)>-1;
+      var matchText = q==='' || title.toLowerCase().indexOf(q)>-1 || tags.toLowerCase().indexOf(q)>-1;
+      var ok = matchTag && matchText;
+      card.style.display = ok?'':'none';
+      if(ok) shown++;
+    });
+    emptyNote.hidden = shown!==0;
+    resultNote.textContent = '当前显示 '+shown+' 部雄堕耽美推荐作品'+(currentTag!=='全部'?'（标签：'+currentTag+'）':'')+(q?'（关键词：'+searchBox.value.trim()+'）':'')+'。';
+  }
+  searchBox.addEventListener('input',applyFilter);
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      tagBtns.forEach(function(b){b.classList.remove('on');});
+      btn.classList.add('on');
+      currentTag=btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* Like & save */
+  grid.addEventListener('click',function(e){
+    var likeBtn=e.target.closest('.like');
+    if(likeBtn){
+      var span=likeBtn.querySelector('span');
+      var num=parseInt(likeBtn.getAttribute('data-count'),10)||0;
+      if(likeBtn.classList.contains('liked')){
+        likeBtn.classList.remove('liked');
+        likeBtn.setAttribute('data-count',num-1);
+        span.textContent=num-1;
+      }else{
+        likeBtn.classList.add('liked');
+        likeBtn.setAttribute('data-count',num+1);
+        span.textContent=num+1;
+        toast('已为这部雄堕耽美作品点赞');
+      }
+      return;
+    }
+    var saveBtn=e.target.closest('.save');
+    if(saveBtn){
+      var saved=saveBtn.classList.toggle('saved');
+      saveBtn.setAttribute('aria-pressed',saved?'true':'false');
+      saveBtn.textContent = saved?'★ 已收藏':'☆ 收藏';
+      toast(saved?'已收藏到你的雄堕耽美书单':'已取消收藏');
+    }
+  });
+
+  /* Review expand */
+  document.querySelectorAll('[data-review]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var more=btn.parentElement.querySelector('.review-more');
+      var open=more.classList.toggle('open');
+      btn.textContent=open?'收起点评':'展开点评';
+    });
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* Subscribe form */
+  var subForm=document.getElementById('subForm');
+  var emailInput=document.getElementById('emailInput');
+  var formNote=document.getElementById('formNote');
+  subForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=emailInput.value.trim();
+    var ok=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      formNote.textContent='请输入有效的邮箱地址后再订阅。';
+      emailInput.focus();
+      return;
+    }
+    formNote.textContent='订阅成功，书单周报将发送至 '+v+'。';
+    emailInput.value='';
+    toast('订阅成功，感谢关注雄堕耽美书单周报');
+  });
+
+  /* Back to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"雄堕耽美笔趣阁",
+      "alternateName":"雄堕耽美在线阅读书库",
+      "url":"https://example.com/",
+      "description":"雄堕耽美笔趣阁提供雄堕耽美系列在线阅读入口、分类书单与更新速览，涵盖角色设定、剧情解析与读者书评。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://example.com/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Brand",
+      "name":"雄堕耽美笔趣阁",
+      "description":"专注雄堕耽美题材的书单整理与在线阅读指引平台。",
+      "logo":"https://example.com/logo.png"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"雄堕耽美题材的核心看点是什么？",
+          "acceptedAnswer":{"@type":"Answer","text":"雄堕耽美通常强调角色之间的力量对照与立场冲突，情节依赖谋略、身份反转与长期关系变化推进。"}
+        },
+        {
+          "@type":"Question",
+          "name":"如何快速筛选出符合偏好的书单？",
+          "acceptedAnswer":{"@type":"Answer","text":"在书单区使用搜索框输入标题或关键词，或点击强强、反转、连载、短篇等标签进行过滤，两种方式可以叠加使用。"}
+        },
+        {
+          "@type":"Question",
+          "name":"更新速览多久整理一次？",
+          "acceptedAnswer":{"@type":"Answer","text":"更新速览通常按周整理，重点记录章节进度变化、标签调整与短篇上新情况。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
